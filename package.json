@@ -1,0 +1,19 @@
+{
+  "name": "saas-pdf-converter",
+  "version": "1.0.0",
+  "description": "High-fidelity URL-to-PDF SaaS converter app using Puppeteer and Express",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "jszip": "^3.10.2",
+    "onnxruntime-node": "^1.31.1",
+    "pdf-lib": "^1.17.1",
+    "pdfjs-dist": "^6.5.438",
+    "puppeteer": "^22.6.0",
+    "sharp": "^0.35.1"
+  }
+}

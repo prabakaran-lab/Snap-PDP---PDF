@@ -1,0 +1,11 @@
+node_modules/
+
+# Private to this computer: saved store passwords, client names, captured pages and PDFs
+data/
+exports/
+.env*
+*.log
+
+# Not part of the app
+_old_version/
+pdp_enrichment_comparison_tool.html
